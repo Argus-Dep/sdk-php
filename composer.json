@@ -1,0 +1,37 @@
+{
+    "name": "argus-dep/sdk",
+    "description": "Official PHP SDK for the Argus dependency monitoring API",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["argus", "dependency", "monitoring", "security", "composer", "npm"],
+    "require": {
+        "php": "^8.2",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0",
+        "orchestra/testbench": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ArgusSDK\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ArgusSDK\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ArgusSDK\\Laravel\\ArgusServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
